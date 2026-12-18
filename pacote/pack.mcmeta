@@ -1,0 +1,12 @@
+{
+ "pack": {
+  "description": "Gavetas (Storage Drawers) - Potatos",
+  "pack_format": 97,
+  "supported_formats": [
+   34,
+   200
+  ],
+  "min_format": 34,
+  "max_format": 200
+ }
+}

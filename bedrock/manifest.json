@@ -1,0 +1,29 @@
+{
+ "format_version": 2,
+ "header": {
+  "name": "Gavetas Potatos (Bedrock)",
+  "description": "Texturas das gavetas de armazenamento",
+  "uuid": "8af2ccaf-38e9-5627-ad6d-1503dbec7972",
+  "version": [
+   1,
+   0,
+   0
+  ],
+  "min_engine_version": [
+   1,
+   21,
+   0
+  ]
+ },
+ "modules": [
+  {
+   "type": "resources",
+   "uuid": "d0d611ca-0666-576d-9606-525b787e81ea",
+   "version": [
+    1,
+    0,
+    0
+   ]
+  }
+ ]
+}

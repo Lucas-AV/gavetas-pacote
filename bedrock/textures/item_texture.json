@@ -1,0 +1,36 @@
+{
+ "resource_pack_name": "gavetas_potatos",
+ "texture_name": "atlas.items",
+ "texture_data": {
+  "gavetas_gaveta_simples": {
+   "textures": "textures/items/gavetas/gaveta_simples"
+  },
+  "gavetas_gaveta_quadrupla": {
+   "textures": "textures/items/gavetas/gaveta_quadrupla"
+  },
+  "gavetas_controlador_gavetas": {
+   "textures": "textures/items/gavetas/controlador_gavetas"
+  },
+  "gavetas_chave_gaveta": {
+   "textures": "textures/items/gavetas/chave_gaveta"
+  },
+  "gavetas_upgrade_ferro": {
+   "textures": "textures/items/gavetas/upgrade_ferro"
+  },
+  "gavetas_upgrade_ouro": {
+   "textures": "textures/items/gavetas/upgrade_ouro"
+  },
+  "gavetas_upgrade_diamante": {
+   "textures": "textures/items/gavetas/upgrade_diamante"
+  },
+  "gavetas_upgrade_esmeralda": {
+   "textures": "textures/items/gavetas/upgrade_esmeralda"
+  },
+  "gavetas_upgrade_netherite": {
+   "textures": "textures/items/gavetas/upgrade_netherite"
+  },
+  "gavetas_upgrade_vazio": {
+   "textures": "textures/items/gavetas/upgrade_vazio"
+  }
+ }
+}
